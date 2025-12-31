@@ -1,0 +1,8 @@
+{
+  "name": "Burmese YouTube Transcriber & Narrator",
+  "description": "Extract, summarize, and translate YouTube transcripts into Burmese with professional narrative style and technical term preservation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
